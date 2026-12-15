@@ -1,0 +1,479 @@
+1
+00:00:00,000 --> 00:00:02,600
+Na semana passada, eu disse que o Pai Tempo sempre vence...
+
+2
+00:00:02,600 --> 00:00:06,160
+Esta semana, os físicos anunciaram algo mais estranho.
+
+3
+00:00:06,160 --> 00:00:08,660
+O próprio Pai Tempo pode estar quebrado.
+
+4
+00:00:08,660 --> 00:00:10,160
+Não os nossos relógios.
+
+5
+00:00:10,160 --> 00:00:11,540
+Não os nossos calendários.
+
+6
+00:00:11,540 --> 00:00:12,840
+O próprio tempo...
+
+7
+00:00:12,840 --> 00:00:15,500
+pode ter uma pequena falha embutida nele.
+
+8
+00:00:15,500 --> 00:00:19,800
+Uma falha da qual nenhum relógio, por mais perfeito que seja, pode escapar.
+
+9
+00:00:19,800 --> 00:00:23,020
+Então hoje fazemos a pergunta que está por baixo de todas as outras.
+
+10
+00:00:23,020 --> 00:00:26,280
+O tempo é real, sólido e exato...
+
+11
+00:00:26,280 --> 00:00:31,420
+ou a coisa que mais tememos é, no seu núcleo, realmente incerta?
+
+12
+00:00:31,420 --> 00:00:33,160
+Olá a todos, bem-vindos de volta.
+
+13
+00:00:33,160 --> 00:00:39,500
+Eu sou Kripesh, e hoje fazemos uma pergunta que soa como física, mas na verdade é sobre a sua vida.
+
+14
+00:00:39,500 --> 00:00:42,480
+Neste vídeo entenderemos três coisas.
+
+15
+00:00:42,480 --> 00:00:45,540
+O que os físicos realmente encontraram esta semana.
+
+16
+00:00:45,540 --> 00:00:48,180
+Por que uma falha pequena demais para ser medida ainda importa.
+
+17
+00:00:48,180 --> 00:00:50,620
+E a parte desconfortável...
+
+18
+00:00:50,620 --> 00:00:54,020
+por que temos tanto medo do tempo, afinal.
+
+19
+00:00:54,020 --> 00:00:56,840
+Primeiro, entendam como os nossos relógios ficaram bons.
+
+20
+00:00:56,840 --> 00:01:04,580
+Os melhores relógios atômicos da Terra são tão precisos que não ganhariam nem perderiam um único segundo em bilhões de anos.
+
+21
+00:01:04,580 --> 00:01:10,120
+Usamos eles para guiar satélites, para operar a internet, para manter o mundo moderno inteiro em sincronia.
+
+22
+00:01:10,120 --> 00:01:13,300
+E por cem anos, assumimos algo simples.
+
+23
+00:01:13,300 --> 00:01:16,040
+Se um relógio erra, a culpa é nossa.
+
+24
+00:01:16,040 --> 00:01:19,180
+Engenharia melhor, materiais melhores, isolamento melhor...
+
+25
+00:01:19,180 --> 00:01:21,440
+e um dia, um relógio perfeito.
+
+26
+00:01:21,440 --> 00:01:23,360
+O próprio tempo nunca foi o problema.
+
+27
+00:01:23,360 --> 00:01:24,520
+O tempo era a régua.
+
+28
+00:01:24,520 --> 00:01:26,380
+Nós é que éramos ruins em lê-la.
+
+29
+00:01:26,380 --> 00:01:33,040
+Esta semana, uma equipe de físicos liderada por Nicola Bortolotti em Roma publicou cálculos sugerindo o contrário.
+
+30
+00:01:33,040 --> 00:01:35,180
+Talvez a própria régua trema.
+
+31
+00:01:35,180 --> 00:01:38,960
+Para entender por quê, vocês precisam de um dos enigmas mais profundos da física.
+
+32
+00:01:38,960 --> 00:01:43,780
+No mundo quântico, coisas minúsculas podem existir em muitos estados possíveis ao mesmo tempo.
+
+33
+00:01:43,780 --> 00:01:45,880
+Isso se chama superposição.
+
+34
+00:01:45,880 --> 00:01:49,220
+Mas quando olhamos, sempre encontramos um único resultado.
+
+35
+00:01:49,220 --> 00:01:52,720
+Algo transforma muitas possibilidades em uma só realidade.
+
+36
+00:01:52,720 --> 00:01:54,980
+Os físicos chamam esse momento de colapso...
+
+37
+00:01:54,980 --> 00:02:02,180
+e depois de cem anos, ainda discutem se o colapso é um evento físico real, ou apenas um truque da matemática.
+
+38
+00:02:02,180 --> 00:02:04,980
+Duas teorias rivais dizem que o colapso é real.
+
+39
+00:02:04,980 --> 00:02:08,960
+A primeira, o modelo de Diósi-Penrose, diz que é a gravidade que faz isso.
+
+40
+00:02:08,960 --> 00:02:16,780
+Cada estado possível de um objeto curva o espaço-tempo de forma um pouco diferente, e a natureza não tolera essa discordância para sempre, então a gravidade força uma escolha.
+
+41
+00:02:16,780 --> 00:02:26,580
+A segunda teoria, chamada Localização Espontânea Contínua, diz que pequenos empurrões aleatórios agem constantemente nos sistemas quânticos, suprimindo silenciosamente as superposições.
+
+42
+00:02:26,580 --> 00:02:36,520
+Pela primeira vez, esta equipe conectou essa segunda teoria, com números reais, a flutuações no próprio espaço-tempo, o tecido do espaço e do tempo da relatividade de Einstein.
+
+43
+00:02:36,520 --> 00:02:40,760
+E quando seguiram a matemática até o fim, ela apontou para algo notável.
+
+44
+00:02:40,760 --> 00:02:46,340
+Se essas teorias do colapso descrevem a natureza, então o próprio tempo deve carregar uma pequena incerteza intrínseca.
+
+45
+00:02:46,340 --> 00:02:48,840
+Não porque os nossos relógios sejam rudimentares.
+
+46
+00:02:48,840 --> 00:02:53,520
+Porque as leis da física colocam um piso em quão precisamente o tempo pode existir.
+
+47
+00:02:53,520 --> 00:02:56,140
+Agora, honestidade, porque isso importa.
+
+48
+00:02:56,140 --> 00:02:58,960
+A falha prevista é absurdamente pequena.
+
+49
+00:02:58,960 --> 00:03:02,940
+Muitas ordens de magnitude abaixo do que os nossos melhores relógios atômicos conseguem sentir.
+
+50
+00:03:02,940 --> 00:03:04,500
+O seu relógio está bem.
+
+51
+00:03:04,500 --> 00:03:05,680
+O seu telefone está bem.
+
+52
+00:03:05,680 --> 00:03:07,300
+Nada na vida diária muda.
+
+53
+00:03:07,300 --> 00:03:08,820
+E isso não é uma prova.
+
+54
+00:03:08,820 --> 00:03:11,320
+Ninguém mediu o tempo oscilando em um laboratório.
+
+55
+00:03:11,320 --> 00:03:18,980
+São cálculos, e eles só se sustentam se essas teorias não convencionais estiverem certas, o que a maioria dos físicos ainda não aceita.
+
+56
+00:03:18,980 --> 00:03:20,840
+Essa é a verdadeira controvérsia.
+
+57
+00:03:20,840 --> 00:03:25,920
+Por um século, a corrente principal tratou o colapso como contabilidade, não como física.
+
+58
+00:03:25,920 --> 00:03:32,900
+Sir Roger Penrose argumenta há décadas que a gravidade deve estar envolvida, e grande parte da área discordou educadamente.
+
+59
+00:03:32,900 --> 00:03:40,320
+O que este artigo faz é dar a esse argumento uma consequência que um dia poderemos testar, uma forma de distinguir as teorias rivais.
+
+60
+00:03:40,320 --> 00:03:42,580
+Uma falha no tempo seria uma impressão digital.
+
+61
+00:03:42,580 --> 00:03:46,460
+Mas recuem um passo, porque o choque mais profundo é mais antigo que este artigo.
+
+62
+00:03:46,460 --> 00:03:48,920
+O tempo nunca foi tão sólido quanto fingimos.
+
+63
+00:03:48,920 --> 00:03:51,320
+Einstein mostrou que o tempo se curva.
+
+64
+00:03:51,320 --> 00:03:53,600
+Movam-se mais rápido, e o tempo de vocês desacelera.
+
+65
+00:03:53,600 --> 00:03:56,760
+Fiquem perto de algo massivo, e o tempo de vocês desacelera.
+
+66
+00:03:56,760 --> 00:04:04,680
+Os satélites que guiam o seu telefone têm relógios que batem em um ritmo diferente dos relógios no chão, e os engenheiros corrigem isso todos os dias.
+
+67
+00:04:04,680 --> 00:04:10,600
+E no nível mais profundo da gravidade quântica, em uma equação famosa, o tempo nem aparece.
+
+68
+00:04:10,600 --> 00:04:13,360
+Alguns físicos agora suspeitam que o tempo não é fundamental.
+
+69
+00:04:13,360 --> 00:04:17,800
+Ele pode emergir, como a temperatura emerge de bilhões de átomos em movimento.
+
+70
+00:04:17,800 --> 00:04:20,140
+Não um ingrediente básico da realidade...
+
+71
+00:04:20,140 --> 00:04:22,720
+um padrão que aparece quando você afasta o olhar.
+
+72
+00:04:22,720 --> 00:04:26,880
+Se isso for verdade, uma pequena incerteza no tempo não é um defeito.
+
+73
+00:04:26,880 --> 00:04:28,000
+É uma pista.
+
+74
+00:04:28,000 --> 00:04:30,360
+Rachaduras aparecem em coisas que são construídas.
+
+75
+00:04:30,360 --> 00:04:32,380
+E agora a parte que dói um pouco.
+
+76
+00:04:32,380 --> 00:04:34,880
+Vivemos como se o tempo fosse uma conta bancária, esvaziando.
+
+77
+00:04:34,880 --> 00:04:36,600
+Atrasados aos vinte e cinco.
+
+78
+00:04:36,600 --> 00:04:37,900
+Tarde aos quarenta.
+
+79
+00:04:37,900 --> 00:04:40,900
+Vemos nossos pais envelhecerem e sentimos a conta esvaziando.
+
+80
+00:04:40,900 --> 00:04:44,800
+Ficamos acordados às três da manhã fazendo contas com os anos.
+
+81
+00:04:44,800 --> 00:04:49,120
+Escrevi um livro inteiro sobre esse medo, porque acredito em algo simples.
+
+82
+00:04:49,120 --> 00:04:50,860
+Nós não tememos realmente a morte.
+
+83
+00:04:50,860 --> 00:04:52,280
+Tememos o tempo...
+
+84
+00:04:52,280 --> 00:04:59,120
+a sensação de que ele está acabando, exatamente, segundo a segundo, como areia em uma ampulheta perfeita.
+
+85
+00:04:59,120 --> 00:05:02,280
+Mas e se a ampulheta nunca foi perfeita?
+
+86
+00:05:02,280 --> 00:05:12,100
+E se, no fundo mesmo da realidade, o tempo não flui como um rio, suave e implacável, mas treme, incerto, inacabado?
+
+87
+00:05:12,100 --> 00:05:15,160
+Nosso pânico é construído sobre uma imagem do tempo como exato.
+
+88
+00:05:15,160 --> 00:05:18,800
+A física está nos dizendo silenciosamente que essa imagem nunca foi exata.
+
+89
+00:05:18,800 --> 00:05:22,200
+Então aqui está a minha opinião honesta, e vocês podem não gostar.
+
+90
+00:05:22,200 --> 00:05:23,560
+O tempo não é um rio.
+
+91
+00:05:23,560 --> 00:05:26,000
+Um rio flui, você olhando ou não.
+
+92
+00:05:26,000 --> 00:05:28,800
+O tempo é a cicatriz que a mudança deixa em nós.
+
+93
+00:05:28,800 --> 00:05:30,520
+Nunca medimos o próprio tempo.
+
+94
+00:05:30,520 --> 00:05:39,280
+Medimos a mudança, o balanço de um pêndulo, a vibração de um átomo, os fios grisalhos no cabelo dos nossos pais, e chamamos essa medição de tempo.
+
+95
+00:05:39,280 --> 00:05:42,020
+Nossos relógios não nos dizem o que é o tempo.
+
+96
+00:05:42,020 --> 00:05:44,860
+Eles nos dizem o quanto temos medo de ficar sem ele.
+
+97
+00:05:44,860 --> 00:05:49,700
+Uma falha no tempo não nos livra do envelhecimento, nem devolve os anos de ninguém.
+
+98
+00:05:49,700 --> 00:05:51,520
+Mas ela faz algo mais silencioso.
+
+99
+00:05:51,520 --> 00:05:57,100
+Ela nos lembra que a coisa mais implacável das nossas vidas não é tão sólida quanto o nosso medo faz parecer.
+
+100
+00:05:57,100 --> 00:05:59,880
+Então, o tempo está quebrado?
+
+101
+00:05:59,880 --> 00:06:01,560
+Aqui está a minha resposta em uma linha.
+
+102
+00:06:01,560 --> 00:06:04,480
+O tempo é real do jeito que o dinheiro é real.
+
+103
+00:06:04,480 --> 00:06:07,800
+Ele governa as nossas vidas porque tudo se move por ele...
+
+104
+00:06:07,800 --> 00:06:11,500
+mas por baixo, na menor escala, ele pode tremer.
+
+105
+00:06:11,500 --> 00:06:13,480
+E talvez esse tremor não seja uma falha.
+
+106
+00:06:13,480 --> 00:06:17,440
+Talvez seja o universo admitindo que o tempo foi construído, não dado.
+
+107
+00:06:17,440 --> 00:06:26,500
+Essa pergunta é o coração do meu livro, Time, Space and Consciousness, onde pergunto como o tempo molda tudo o que construímos e tudo o que perdemos.
+
+108
+00:06:26,500 --> 00:06:30,460
+O livro já está publicado, e o link está no meu perfil.
+
+109
+00:06:30,460 --> 00:06:38,180
+E se a sua mente não parar esta noite, se o relógio na parede parecer mais alto do que deveria, eu construí algo gratuito exatamente para essas noites.
+
+110
+00:06:38,180 --> 00:06:41,260
+Softday, um companheiro calmo para as noites em que a sua mente não para.
+
+111
+00:06:41,260 --> 00:06:42,620
+O link está no meu perfil.
+
+112
+00:06:42,620 --> 00:06:44,300
+Agora quero perguntar algo a vocês.
+
+113
+00:06:44,300 --> 00:06:49,020
+Se o próprio tempo é incerto no seu núcleo, o que isso faz com vocês...
+
+114
+00:06:49,020 --> 00:06:51,840
+faz vocês se sentirem mais livres, ou mais assustados?
+
+115
+00:06:51,840 --> 00:06:53,040
+Contem nos comentários.
+
+116
+00:06:53,040 --> 00:06:55,300
+Eu leio todos, e estou genuinamente curioso.
+
+117
+00:06:55,300 --> 00:06:59,980
+Se este vídeo mudou como vocês olham para o relógio, inscrevam-se e fiquem comigo.
+
+118
+00:06:59,980 --> 00:07:11,380
+Porque da próxima vez, veremos as primeiras imagens do telescópio Roman da NASA, dez milhões de estrelas em um único quadro, e uma máquina construída para esconder uma estrela e assim ver os planetas escondidos na sua luz.
+
+119
+00:07:11,380 --> 00:07:13,280
+Obrigado por assistir.
+
+120
+00:07:13,280 --> 00:07:14,900
+Vejo vocês no próximo.

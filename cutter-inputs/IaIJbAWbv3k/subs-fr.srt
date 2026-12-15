@@ -1,0 +1,479 @@
+1
+00:00:00,000 --> 00:00:02,600
+La semaine dernière, je vous ai dit que le Père Temps gagne toujours...
+
+2
+00:00:02,600 --> 00:00:06,160
+Cette semaine, les physiciens ont annoncé quelque chose de plus étrange.
+
+3
+00:00:06,160 --> 00:00:08,660
+Le Père Temps lui-même serait peut-être cassé.
+
+4
+00:00:08,660 --> 00:00:10,160
+Pas nos horloges.
+
+5
+00:00:10,160 --> 00:00:11,540
+Pas nos calendriers.
+
+6
+00:00:11,540 --> 00:00:12,840
+Le temps lui-même...
+
+7
+00:00:12,840 --> 00:00:15,500
+pourrait contenir un minuscule défaut.
+
+8
+00:00:15,500 --> 00:00:19,800
+Un défaut auquel aucune horloge, aussi parfaite soit-elle, ne peut échapper.
+
+9
+00:00:19,800 --> 00:00:23,020
+Alors aujourd'hui, nous posons la question sous toutes les autres.
+
+10
+00:00:23,020 --> 00:00:26,280
+Le temps est-il réel, solide et exact...
+
+11
+00:00:26,280 --> 00:00:31,420
+ou la chose que nous craignons le plus est-elle, en son cœur, vraiment incertaine ?
+
+12
+00:00:31,420 --> 00:00:33,160
+Bonjour à tous, bienvenue à nouveau.
+
+13
+00:00:33,160 --> 00:00:39,500
+Je suis Kripesh, et aujourd'hui nous posons une question qui ressemble à de la physique, mais qui concerne en réalité votre vie.
+
+14
+00:00:39,500 --> 00:00:42,480
+Dans cette vidéo, nous comprendrons trois choses.
+
+15
+00:00:42,480 --> 00:00:45,540
+Ce que les physiciens ont vraiment trouvé cette semaine.
+
+16
+00:00:45,540 --> 00:00:48,180
+Pourquoi un défaut trop petit pour être mesuré compte quand même.
+
+17
+00:00:48,180 --> 00:00:50,620
+Et la partie inconfortable...
+
+18
+00:00:50,620 --> 00:00:54,020
+pourquoi nous avons si peur du temps, au fond.
+
+19
+00:00:54,020 --> 00:00:56,840
+D'abord, comprenez à quel point nos horloges sont devenues bonnes.
+
+20
+00:00:56,840 --> 00:01:04,580
+Les meilleures horloges atomiques de la Terre sont si précises qu'elles ne gagneraient ni ne perdraient une seule seconde en des milliards d'années.
+
+21
+00:01:04,580 --> 00:01:10,120
+Nous les utilisons pour guider les satellites, faire fonctionner internet, garder le monde moderne entier en rythme.
+
+22
+00:01:10,120 --> 00:01:13,300
+Et pendant cent ans, nous avons supposé quelque chose de simple.
+
+23
+00:01:13,300 --> 00:01:16,040
+Si une horloge se trompe, c'est notre faute.
+
+24
+00:01:16,040 --> 00:01:19,180
+Une meilleure ingénierie, de meilleurs matériaux, une meilleure isolation...
+
+25
+00:01:19,180 --> 00:01:21,440
+et un jour, une horloge parfaite.
+
+26
+00:01:21,440 --> 00:01:23,360
+Le temps lui-même n'a jamais été le problème.
+
+27
+00:01:23,360 --> 00:01:24,520
+Le temps était la règle.
+
+28
+00:01:24,520 --> 00:01:26,380
+Nous étions juste mauvais pour la lire.
+
+29
+00:01:26,380 --> 00:01:33,040
+Cette semaine, une équipe de physiciens dirigée par Nicola Bortolotti à Rome a publié des calculs suggérant le contraire.
+
+30
+00:01:33,040 --> 00:01:35,180
+Peut-être que la règle elle-même tremble.
+
+31
+00:01:35,180 --> 00:01:38,960
+Pour comprendre pourquoi, il vous faut l'une des énigmes les plus profondes de la physique.
+
+32
+00:01:38,960 --> 00:01:43,780
+Dans le monde quantique, les choses minuscules peuvent exister dans de nombreux états possibles à la fois.
+
+33
+00:01:43,780 --> 00:01:45,880
+Cela s'appelle la superposition.
+
+34
+00:01:45,880 --> 00:01:49,220
+Mais quand nous regardons, nous trouvons toujours un seul résultat.
+
+35
+00:01:49,220 --> 00:01:52,720
+Quelque chose transforme de nombreuses possibilités en une seule réalité.
+
+36
+00:01:52,720 --> 00:01:54,980
+Les physiciens appellent ce moment l'effondrement...
+
+37
+00:01:54,980 --> 00:02:02,180
+et après cent ans, ils débattent encore de savoir si l'effondrement est un événement physique réel, ou juste un tour des mathématiques.
+
+38
+00:02:02,180 --> 00:02:04,980
+Deux théories rivales disent que l'effondrement est réel.
+
+39
+00:02:04,980 --> 00:02:08,960
+La première, le modèle de Diósi-Penrose, dit que c'est la gravité qui le fait.
+
+40
+00:02:08,960 --> 00:02:16,780
+Chaque état possible d'un objet courbe l'espace-temps un peu différemment, et la nature ne peut tolérer ce désaccord éternellement, alors la gravité force un choix.
+
+41
+00:02:16,780 --> 00:02:26,580
+La deuxième théorie, appelée Localisation Spontanée Continue, dit que de minuscules poussées aléatoires agissent constamment sur les systèmes quantiques, supprimant silencieusement les superpositions.
+
+42
+00:02:26,580 --> 00:02:36,520
+Pour la première fois, cette équipe a relié cette deuxième théorie, avec de vrais chiffres, à des fluctuations dans l'espace-temps lui-même, le tissu de l'espace et du temps de la relativité d'Einstein.
+
+43
+00:02:36,520 --> 00:02:40,760
+Et quand ils ont suivi les mathématiques jusqu'au bout, elles pointaient vers quelque chose de remarquable.
+
+44
+00:02:40,760 --> 00:02:46,340
+Si ces théories de l'effondrement décrivent la nature, alors le temps lui-même doit porter une minuscule incertitude intrinsèque.
+
+45
+00:02:46,340 --> 00:02:48,840
+Pas parce que nos horloges sont grossières.
+
+46
+00:02:48,840 --> 00:02:53,520
+Parce que les lois de la physique mettent un plancher à la précision avec laquelle le temps peut exister.
+
+47
+00:02:53,520 --> 00:02:56,140
+Maintenant, l'honnêteté, parce que cela compte.
+
+48
+00:02:56,140 --> 00:02:58,960
+Le défaut prédit est absurdement petit.
+
+49
+00:02:58,960 --> 00:03:02,940
+Plusieurs ordres de grandeur en dessous de ce que nos meilleures horloges atomiques peuvent ressentir.
+
+50
+00:03:02,940 --> 00:03:04,500
+Votre montre va bien.
+
+51
+00:03:04,500 --> 00:03:05,680
+Votre téléphone va bien.
+
+52
+00:03:05,680 --> 00:03:07,300
+Rien dans la vie quotidienne ne change.
+
+53
+00:03:07,300 --> 00:03:08,820
+Et ce n'est pas une preuve.
+
+54
+00:03:08,820 --> 00:03:11,320
+Personne n'a mesuré le temps vaciller dans un laboratoire.
+
+55
+00:03:11,320 --> 00:03:18,980
+Ce sont des calculs, et ils ne tiennent que si ces théories non conventionnelles sont justes, ce que la plupart des physiciens n'acceptent pas encore.
+
+56
+00:03:18,980 --> 00:03:20,840
+C'est la vraie controverse.
+
+57
+00:03:20,840 --> 00:03:25,920
+Pendant un siècle, le courant dominant a traité l'effondrement comme de la comptabilité, pas comme de la physique.
+
+58
+00:03:25,920 --> 00:03:32,900
+Sir Roger Penrose soutient depuis des décennies que la gravité doit être impliquée, et une grande partie du domaine a poliment désapprouvé.
+
+59
+00:03:32,900 --> 00:03:40,320
+Ce que fait cet article, c'est donner à cet argument une conséquence que nous pourrons peut-être tester un jour, un moyen de distinguer les théories rivales.
+
+60
+00:03:40,320 --> 00:03:42,580
+Un défaut dans le temps serait une empreinte digitale.
+
+61
+00:03:42,580 --> 00:03:46,460
+Mais reculez, car le choc plus profond est plus ancien que cet article.
+
+62
+00:03:46,460 --> 00:03:48,920
+Le temps n'a jamais été aussi solide que nous le prétendons.
+
+63
+00:03:48,920 --> 00:03:51,320
+Einstein a montré que le temps se courbe.
+
+64
+00:03:51,320 --> 00:03:53,600
+Bougez plus vite, et votre temps ralentit.
+
+65
+00:03:53,600 --> 00:03:56,760
+Tenez-vous près de quelque chose de massif, et votre temps ralentit.
+
+66
+00:03:56,760 --> 00:04:04,680
+Les satellites qui guident votre téléphone ont des horloges qui battent à un rythme différent des horloges au sol, et les ingénieurs corrigent cela chaque jour.
+
+67
+00:04:04,680 --> 00:04:10,600
+Et au niveau le plus profond de la gravité quantique, dans une célèbre équation, le temps n'apparaît pas du tout.
+
+68
+00:04:10,600 --> 00:04:13,360
+Certains physiciens soupçonnent maintenant que le temps n'est pas fondamental.
+
+69
+00:04:13,360 --> 00:04:17,800
+Il pourrait émerger, comme la température émerge de milliards d'atomes en mouvement.
+
+70
+00:04:17,800 --> 00:04:20,140
+Pas un ingrédient de base de la réalité...
+
+71
+00:04:20,140 --> 00:04:22,720
+un motif qui apparaît quand on prend du recul.
+
+72
+00:04:22,720 --> 00:04:26,880
+Si c'est vrai, une minuscule incertitude dans le temps n'est pas un défaut.
+
+73
+00:04:26,880 --> 00:04:28,000
+C'est un indice.
+
+74
+00:04:28,000 --> 00:04:30,360
+Les fissures apparaissent dans les choses qui sont construites.
+
+75
+00:04:30,360 --> 00:04:32,380
+Et maintenant la partie qui fait un peu mal.
+
+76
+00:04:32,380 --> 00:04:34,880
+Nous vivons comme si le temps était un compte en banque qui se vide.
+
+77
+00:04:34,880 --> 00:04:36,600
+En retard à vingt-cinq ans.
+
+78
+00:04:36,600 --> 00:04:37,900
+Trop tard à quarante.
+
+79
+00:04:37,900 --> 00:04:40,900
+Nous regardons nos parents vieillir et sentons le compte se vider.
+
+80
+00:04:40,900 --> 00:04:44,800
+Nous restons éveillés à trois heures du matin à faire de l'arithmétique avec les années.
+
+81
+00:04:44,800 --> 00:04:49,120
+J'ai écrit un livre entier sur cette peur, parce que je crois quelque chose de simple.
+
+82
+00:04:49,120 --> 00:04:50,860
+Nous ne craignons pas vraiment la mort.
+
+83
+00:04:50,860 --> 00:04:52,280
+Nous craignons le temps...
+
+84
+00:04:52,280 --> 00:04:59,120
+le sentiment qu'il s'épuise, exactement, seconde par seconde, comme du sable dans un sablier parfait.
+
+85
+00:04:59,120 --> 00:05:02,280
+Mais si le sablier n'avait jamais été parfait ?
+
+86
+00:05:02,280 --> 00:05:12,100
+Et si, au fond même de la réalité, le temps ne coulait pas comme un fleuve, doux et impitoyable, mais tremblait, incertain, inachevé ?
+
+87
+00:05:12,100 --> 00:05:15,160
+Notre panique repose sur une image du temps comme exact.
+
+88
+00:05:15,160 --> 00:05:18,800
+La physique nous dit silencieusement que cette image n'a jamais été exacte.
+
+89
+00:05:18,800 --> 00:05:22,200
+Alors voici mon opinion honnête, et elle pourrait ne pas vous plaire.
+
+90
+00:05:22,200 --> 00:05:23,560
+Le temps n'est pas un fleuve.
+
+91
+00:05:23,560 --> 00:05:26,000
+Un fleuve coule, que vous le regardiez ou non.
+
+92
+00:05:26,000 --> 00:05:28,800
+Le temps est la cicatrice que le changement laisse sur nous.
+
+93
+00:05:28,800 --> 00:05:30,520
+Nous ne mesurons jamais le temps lui-même.
+
+94
+00:05:30,520 --> 00:05:39,280
+Nous mesurons le changement, le balancement d'un pendule, la vibration d'un atome, le gris dans les cheveux de nos parents, et nous appelons cette mesure le temps.
+
+95
+00:05:39,280 --> 00:05:42,020
+Nos horloges ne nous disent pas ce qu'est le temps.
+
+96
+00:05:42,020 --> 00:05:44,860
+Elles nous disent à quel point nous avons peur d'en manquer.
+
+97
+00:05:44,860 --> 00:05:49,700
+Un défaut dans le temps ne nous libère pas du vieillissement, et ne rend ses années à personne.
+
+98
+00:05:49,700 --> 00:05:51,520
+Mais il fait quelque chose de plus silencieux.
+
+99
+00:05:51,520 --> 00:05:57,100
+Il nous rappelle que la chose la plus impitoyable de nos vies n'est pas aussi solide que notre peur la fait paraître.
+
+100
+00:05:57,100 --> 00:05:59,880
+Alors, le temps est-il cassé ?
+
+101
+00:05:59,880 --> 00:06:01,560
+Voici ma réponse en une ligne.
+
+102
+00:06:01,560 --> 00:06:04,480
+Le temps est réel comme l'argent est réel.
+
+103
+00:06:04,480 --> 00:06:07,800
+Il gouverne nos vies parce que tout bouge selon lui...
+
+104
+00:06:07,800 --> 00:06:11,500
+mais en dessous, à la plus petite échelle, il pourrait trembler.
+
+105
+00:06:11,500 --> 00:06:13,480
+Et peut-être que ce tremblement n'est pas un défaut.
+
+106
+00:06:13,480 --> 00:06:17,440
+Peut-être que c'est l'univers qui admet que le temps a été construit, pas donné.
+
+107
+00:06:17,440 --> 00:06:26,500
+Cette question est le cœur de mon livre, Time, Space and Consciousness, où je demande comment le temps façonne tout ce que nous construisons et tout ce que nous perdons.
+
+108
+00:06:26,500 --> 00:06:30,460
+Le livre est publié maintenant, et le lien est sur mon profil.
+
+109
+00:06:30,460 --> 00:06:38,180
+Et si votre esprit ne s'arrête pas ce soir, si l'horloge au mur semble plus forte qu'elle ne devrait, j'ai construit quelque chose de gratuit exactement pour ces nuits.
+
+110
+00:06:38,180 --> 00:06:41,260
+Softday, un compagnon calme pour les nuits où votre esprit ne s'arrête pas.
+
+111
+00:06:41,260 --> 00:06:42,620
+Le lien est sur mon profil.
+
+112
+00:06:42,620 --> 00:06:44,300
+Maintenant, je veux vous demander quelque chose.
+
+113
+00:06:44,300 --> 00:06:49,020
+Si le temps lui-même est incertain en son cœur, qu'est-ce que cela vous fait...
+
+114
+00:06:49,020 --> 00:06:51,840
+cela vous rend-il plus libre, ou plus effrayé ?
+
+115
+00:06:51,840 --> 00:06:53,040
+Dites-le-moi dans les commentaires.
+
+116
+00:06:53,040 --> 00:06:55,300
+Je les lis, et je suis sincèrement curieux.
+
+117
+00:06:55,300 --> 00:06:59,980
+Si cette vidéo a changé votre façon de regarder l'horloge, abonnez-vous et restez avec moi.
+
+118
+00:06:59,980 --> 00:07:11,380
+Parce que la prochaine fois, nous regarderons les premières images du télescope Roman de la NASA, dix millions d'étoiles dans un seul cadre, et une machine construite pour cacher une étoile afin de voir les planètes cachées dans sa lumière.
+
+119
+00:07:11,380 --> 00:07:13,280
+Merci d'avoir regardé.
+
+120
+00:07:13,280 --> 00:07:14,900
+Je vous verrai dans la prochaine.
